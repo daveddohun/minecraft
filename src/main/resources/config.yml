@@ -1,0 +1,39 @@
+# KingdomsCore beállítások
+server-ip: "play.example.hu"
+scoreboard:
+  enabled: true
+  title: "&6&lKINGDOMS"
+economy:
+  start-balance: 1000
+teleport:
+  warmup: 5            # másodperc, adminnak nincs
+spawn:
+  protection-radius: 64
+  pvp: false
+  invincible: true
+  teleport-on-join: false   # minden belépéskor spawnra tegye
+homes:
+  default: 2           # rangokkal bővíthető: kc.homes.5 / .10 / .20
+rtp:
+  radius: 3000
+  min: 300
+  cooldown: 300
+wilderness:
+  build: true
+kingdoms:
+  create-cost: 2000
+  claim-cost: 500      # a királyság bankjából
+  base-claims: 5
+  claims-per-member: 3
+  max-members: 20
+  friendly-fire: false
+  ally-friendly-fire: false
+  explosions: false    # robbanás a claimelt területen
+  respawn-at-home: true
+auction:
+  max-listings: 5      # rangokkal bővíthető: kc.ah.limit.10 / .20 / .50
+  tax-percent: 5
+  duration-hours: 48
+  min-price: 1
+  max-price: 100000000
+  broadcast: true

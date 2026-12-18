@@ -1,0 +1,43 @@
+name: KingdomsCore
+version: 1.0.0
+main: hu.kingdoms.core.KC
+api-version: '1.21'
+description: Teljes Kingdoms szerver mag - királyságok, rangok, shop, aukció, spawn
+commands:
+  spawn: {description: Teleport a spawnra}
+  setspawn: {description: Spawn beállítása, permission: kc.admin}
+  buildspawn: {description: Spawn felépítése a helyeden, permission: kc.admin}
+  sethome: {description: Otthon beállítása, usage: /sethome [név]}
+  home: {description: Teleport otthonba, usage: /home [név]}
+  delhome: {description: Otthon törlése, usage: /delhome <név>}
+  homes: {description: Otthonaid listája}
+  tpa: {description: Teleport kérés, usage: /tpa <játékos>}
+  tpaccept: {description: Teleport kérés elfogadása}
+  tpdeny: {description: Teleport kérés elutasítása}
+  back: {description: Vissza az előző helyre}
+  rtp: {description: Véletlen teleport a vadonba, aliases: [wild]}
+  balance: {description: Egyenleg, aliases: [bal, money]}
+  pay: {description: Pénz küldése, usage: /pay <játékos> <összeg>}
+  baltop: {description: Leggazdagabbak}
+  eco: {description: Gazdaság admin, permission: kc.eco}
+  fly: {description: Repülés, permission: kc.fly}
+  heal: {description: Gyógyítás, permission: kc.heal, aliases: [feed]}
+  god: {description: Sebezhetetlenség, permission: kc.admin}
+  vanish: {description: Láthatatlanság, permission: kc.vanish, aliases: [v]}
+  invsee: {description: Játékos inventory megnyitása, permission: kc.invsee}
+  bypass: {description: Védelem megkerülése, permission: kc.bypass}
+  broadcast: {description: Közlemény, permission: kc.broadcast, aliases: [bc]}
+  kadmin: {description: Királyság admin parancsok, permission: kc.admin}
+  rank: {description: Rang kezelés, permission: kc.rank, aliases: [rang]}
+  kingdom: {description: Királyság parancsok, aliases: [k, kd, kingdoms]}
+  kchat: {description: Királyság chat, aliases: [kc]}
+  shop: {description: Bolt megnyitása}
+  sell: {description: Eladás a boltnak, usage: /sell [hand|all]}
+  ah: {description: Aukciósház, aliases: [auction, aukcio]}
+permissions:
+  kc.mod:
+    default: false
+    children: {kc.vanish: true, kc.invsee: true, kc.fly: true, kc.heal: true, kc.broadcast: true}
+  kc.admin:
+    default: op
+    children: {kc.mod: true, kc.eco: true, kc.bypass: true, kc.rank: true}

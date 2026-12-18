@@ -1,0 +1,141 @@
+# categories.<kulcs>: icon, name, items.<MATERIAL>: {buy, sell}  (-1 = nem vehető / nem adható el)
+categories:
+  blocks:
+    icon: GRASS_BLOCK
+    name: "&aBlokkok"
+    items:
+      STONE: {buy: 8, sell: 1}
+      COBBLESTONE: {buy: 5, sell: 1}
+      DIRT: {buy: 3, sell: 0.5}
+      GRASS_BLOCK: {buy: 5, sell: -1}
+      SAND: {buy: 6, sell: 1}
+      GRAVEL: {buy: 5, sell: 1}
+      OAK_LOG: {buy: 12, sell: 3}
+      SPRUCE_LOG: {buy: 12, sell: 3}
+      BIRCH_LOG: {buy: 12, sell: 3}
+      OAK_PLANKS: {buy: 4, sell: 1}
+      STONE_BRICKS: {buy: 10, sell: 2}
+      BRICKS: {buy: 20, sell: 4}
+      GLASS: {buy: 10, sell: 2}
+      WHITE_WOOL: {buy: 12, sell: 2}
+      SANDSTONE: {buy: 10, sell: 2}
+      TERRACOTTA: {buy: 12, sell: 2}
+      DEEPSLATE: {buy: 10, sell: 2}
+      NETHERRACK: {buy: 4, sell: 0.5}
+      OBSIDIAN: {buy: 120, sell: 20}
+      QUARTZ_BLOCK: {buy: 80, sell: 12}
+  ores:
+    icon: DIAMOND
+    name: "&bÉrcek és anyagok"
+    items:
+      COAL: {buy: 20, sell: 5}
+      IRON_INGOT: {buy: 60, sell: 15}
+      GOLD_INGOT: {buy: 120, sell: 30}
+      COPPER_INGOT: {buy: 30, sell: 6}
+      DIAMOND: {buy: 600, sell: 150}
+      EMERALD: {buy: 400, sell: 100}
+      LAPIS_LAZULI: {buy: 40, sell: 8}
+      REDSTONE: {buy: 30, sell: 6}
+      QUARTZ: {buy: 40, sell: 8}
+      AMETHYST_SHARD: {buy: 50, sell: 10}
+      EXPERIENCE_BOTTLE: {buy: 150, sell: -1}
+  food:
+    icon: COOKED_BEEF
+    name: "&6Étel"
+    items:
+      BREAD: {buy: 15, sell: 3}
+      COOKED_BEEF: {buy: 25, sell: 5}
+      COOKED_PORKCHOP: {buy: 25, sell: 5}
+      COOKED_CHICKEN: {buy: 20, sell: 4}
+      APPLE: {buy: 10, sell: 2}
+      GOLDEN_CARROT: {buy: 40, sell: 8}
+      BAKED_POTATO: {buy: 15, sell: 3}
+      PUMPKIN_PIE: {buy: 30, sell: 6}
+      COOKIE: {buy: 8, sell: 1}
+      GOLDEN_APPLE: {buy: 500, sell: 80}
+  farm:
+    icon: WHEAT
+    name: "&2Farm"
+    items:
+      WHEAT: {buy: 10, sell: 2}
+      WHEAT_SEEDS: {buy: 4, sell: 0.5}
+      CARROT: {buy: 8, sell: 2}
+      POTATO: {buy: 8, sell: 2}
+      BEETROOT: {buy: 8, sell: 2}
+      SUGAR_CANE: {buy: 8, sell: 2}
+      PUMPKIN: {buy: 12, sell: 3}
+      MELON_SLICE: {buy: 5, sell: 1}
+      BAMBOO: {buy: 5, sell: 1}
+      CACTUS: {buy: 8, sell: 2}
+      COCOA_BEANS: {buy: 10, sell: 2}
+      NETHER_WART: {buy: 20, sell: 4}
+      BONE_MEAL: {buy: 10, sell: 2}
+  mobs:
+    icon: ENDER_PEARL
+    name: "&5Mob drop-ok"
+    items:
+      ROTTEN_FLESH: {buy: -1, sell: 1}
+      BONE: {buy: 10, sell: 2}
+      STRING: {buy: 10, sell: 2}
+      SPIDER_EYE: {buy: -1, sell: 2}
+      GUNPOWDER: {buy: 30, sell: 6}
+      ENDER_PEARL: {buy: 100, sell: 25}
+      BLAZE_ROD: {buy: 80, sell: 20}
+      SLIME_BALL: {buy: 40, sell: 8}
+      LEATHER: {buy: 15, sell: 3}
+      FEATHER: {buy: 6, sell: 1}
+      ARROW: {buy: 6, sell: 1}
+      GHAST_TEAR: {buy: -1, sell: 50}
+  tools:
+    icon: IRON_PICKAXE
+    name: "&eEszközök és fegyverek"
+    items:
+      IRON_PICKAXE: {buy: 200, sell: 30}
+      IRON_SWORD: {buy: 180, sell: 25}
+      IRON_AXE: {buy: 180, sell: 25}
+      IRON_SHOVEL: {buy: 100, sell: 15}
+      IRON_HELMET: {buy: 300, sell: 40}
+      IRON_CHESTPLATE: {buy: 480, sell: 60}
+      IRON_LEGGINGS: {buy: 420, sell: 55}
+      IRON_BOOTS: {buy: 240, sell: 30}
+      DIAMOND_PICKAXE: {buy: 2000, sell: 300}
+      DIAMOND_SWORD: {buy: 1500, sell: 250}
+      BOW: {buy: 150, sell: 20}
+      CROSSBOW: {buy: 200, sell: 25}
+      SHIELD: {buy: 150, sell: 20}
+      BUCKET: {buy: 100, sell: 15}
+      WATER_BUCKET: {buy: 120, sell: -1}
+      SHEARS: {buy: 80, sell: 10}
+      FISHING_ROD: {buy: 60, sell: 8}
+      TORCH: {buy: 4, sell: 0.5}
+  redstone:
+    icon: REDSTONE
+    name: "&cRedstone"
+    items:
+      REDSTONE_TORCH: {buy: 20, sell: 3}
+      REPEATER: {buy: 60, sell: 10}
+      COMPARATOR: {buy: 90, sell: 15}
+      PISTON: {buy: 80, sell: 10}
+      STICKY_PISTON: {buy: 120, sell: 15}
+      HOPPER: {buy: 150, sell: 20}
+      DISPENSER: {buy: 100, sell: 15}
+      OBSERVER: {buy: 90, sell: 12}
+      LEVER: {buy: 10, sell: 1}
+      STONE_BUTTON: {buy: 8, sell: 1}
+  decor:
+    icon: CRAFTING_TABLE
+    name: "&dDekoráció és funkció"
+    items:
+      LANTERN: {buy: 30, sell: 5}
+      CHEST: {buy: 40, sell: 6}
+      BARREL: {buy: 40, sell: 6}
+      CRAFTING_TABLE: {buy: 20, sell: 3}
+      FURNACE: {buy: 30, sell: 5}
+      ANVIL: {buy: 300, sell: 40}
+      ENCHANTING_TABLE: {buy: 1500, sell: 200}
+      BOOKSHELF: {buy: 80, sell: 12}
+      WHITE_BED: {buy: 60, sell: 8}
+      FLOWER_POT: {buy: 10, sell: 1}
+      PAINTING: {buy: 20, sell: 3}
+      ITEM_FRAME: {buy: 20, sell: 3}
+      ARMOR_STAND: {buy: 40, sell: 6}
