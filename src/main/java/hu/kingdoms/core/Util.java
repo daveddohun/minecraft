@@ -22,6 +22,8 @@ public final class Util {
 
     public static void send(CommandSender to, String msg) { to.sendMessage(c(KC.PREFIX + msg)); }
 
+    public static void raw(CommandSender to, String msg) { to.sendMessage(c(msg)); }
+
     public static void err(CommandSender to, String msg) { to.sendMessage(c(KC.PREFIX + "&c" + msg)); }
 
     public static String money(double d) {
